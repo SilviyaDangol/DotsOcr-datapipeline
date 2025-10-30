@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15/pagecontent.xsd">
+  <Metadata>
+    <Creator>Label Studio</Creator>
+    <Created>2025-10-13T07:35:23.940602Z</Created>
+    <LastChange>2025-10-13T07:35:23.940656Z</LastChange>
+  </Metadata>
+  <Page imageFilename="26_JPG.jpg" imageWidth="1732" imageHeight="750">
+    <TextRegion id="r1" type="name-field">
+      <Coords points="130,232 1039,232 1039,278 130,278"/>
+      <TextEquiv>
+        <Unicode>Susan K.C</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="date">
+      <Coords points="1171,147 1659,147 1659,228 1171,228"/>
+      <TextEquiv>
+        <Unicode>24042017</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="amount-words">
+      <Coords points="126,275 1124,275 1124,362 126,362"/>
+      <TextEquiv>
+        <Unicode>Nine Thousand Rupees Only</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="amount-number">
+      <Coords points="1221,284 1641,284 1641,363 1221,363"/>
+      <TextEquiv>
+        <Unicode>9,000 /-</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

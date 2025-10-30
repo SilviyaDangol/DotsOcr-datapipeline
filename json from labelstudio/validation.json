@@ -1,0 +1,1106 @@
+[
+  {
+    "id": 50,
+    "annotations": [
+      {
+        "id": 26,
+        "completed_by": 1,
+        "result": [
+          {
+            "original_width": 800,
+            "original_height": 368,
+            "image_rotation": 0,
+            "value": {
+              "x": 73.98692810457517,
+              "y": 5.967604433077579,
+              "width": 23.725490196078425,
+              "height": 12.077294685990335,
+              "rotation": 0
+            },
+            "id": "OP_OYDcbAx",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectangle",
+            "origin": "manual"
+          },
+          {
+            "original_width": 800,
+            "original_height": 368,
+            "image_rotation": 0,
+            "value": {
+              "x": 73.98692810457517,
+              "y": 5.967604433077579,
+              "width": 23.725490196078425,
+              "height": 12.077294685990335,
+              "rotation": 0,
+              "labels": [
+                "date"
+              ]
+            },
+            "id": "OP_OYDcbAx",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "labels",
+            "origin": "manual"
+          },
+          {
+            "original_width": 800,
+            "original_height": 368,
+            "image_rotation": 0,
+            "value": {
+              "x": 73.98692810457517,
+              "y": 5.967604433077579,
+              "width": 23.725490196078425,
+              "height": 12.077294685990335,
+              "rotation": 0,
+              "text": [
+                "15032016"
+              ]
+            },
+            "id": "OP_OYDcbAx",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          },
+          {
+            "original_width": 800,
+            "original_height": 368,
+            "image_rotation": 0,
+            "value": {
+              "x": 3.8562091503267975,
+              "y": 17.192384200056832,
+              "width": 69.6078431372549,
+              "height": 10.940608127308892,
+              "rotation": 0
+            },
+            "id": "NSd4TR8B40",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectangle",
+            "origin": "manual"
+          },
+          {
+            "original_width": 800,
+            "original_height": 368,
+            "image_rotation": 0,
+            "value": {
+              "x": 3.8562091503267975,
+              "y": 17.192384200056832,
+              "width": 69.6078431372549,
+              "height": 10.940608127308892,
+              "rotation": 0,
+              "labels": [
+                "name-field"
+              ]
+            },
+            "id": "NSd4TR8B40",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "labels",
+            "origin": "manual"
+          },
+          {
+            "original_width": 800,
+            "original_height": 368,
+            "image_rotation": 0,
+            "value": {
+              "x": 3.8562091503267975,
+              "y": 17.192384200056832,
+              "width": 69.6078431372549,
+              "height": 10.940608127308892,
+              "rotation": 0,
+              "text": [
+                "Dadaba D.Pradeep Kumar"
+              ]
+            },
+            "id": "NSd4TR8B40",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          },
+          {
+            "original_width": 800,
+            "original_height": 368,
+            "image_rotation": 0,
+            "value": {
+              "x": 3.5294117647058822,
+              "y": 28.275078147200905,
+              "width": 68.4313725490196,
+              "height": 17.05029838022165,
+              "rotation": 0
+            },
+            "id": "5gJAabecWQ",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectangle",
+            "origin": "manual"
+          },
+          {
+            "original_width": 800,
+            "original_height": 368,
+            "image_rotation": 0,
+            "value": {
+              "x": 3.5294117647058822,
+              "y": 28.275078147200905,
+              "width": 68.4313725490196,
+              "height": 17.05029838022165,
+              "rotation": 0,
+              "labels": [
+                "amount-words"
+              ]
+            },
+            "id": "5gJAabecWQ",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "labels",
+            "origin": "manual"
+          },
+          {
+            "original_width": 800,
+            "original_height": 368,
+            "image_rotation": 0,
+            "value": {
+              "x": 3.5294117647058822,
+              "y": 28.275078147200905,
+              "width": 68.4313725490196,
+              "height": 17.05029838022165,
+              "rotation": 0,
+              "text": [
+                "Eighty Eight lakhs"
+              ]
+            },
+            "id": "5gJAabecWQ",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          },
+          {
+            "original_width": 800,
+            "original_height": 368,
+            "image_rotation": 0,
+            "value": {
+              "x": 76.27450980392156,
+              "y": 36.37396987780619,
+              "width": 19.673202614379093,
+              "height": 8.667235009946005,
+              "rotation": 0
+            },
+            "id": "ThHG6wWcP1",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectangle",
+            "origin": "manual"
+          },
+          {
+            "original_width": 800,
+            "original_height": 368,
+            "image_rotation": 0,
+            "value": {
+              "x": 76.27450980392156,
+              "y": 36.37396987780619,
+              "width": 19.673202614379093,
+              "height": 8.667235009946005,
+              "rotation": 0,
+              "labels": [
+                "amount-number"
+              ]
+            },
+            "id": "ThHG6wWcP1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "labels",
+            "origin": "manual"
+          },
+          {
+            "original_width": 800,
+            "original_height": 368,
+            "image_rotation": 0,
+            "value": {
+              "x": 76.27450980392156,
+              "y": 36.37396987780619,
+              "width": 19.673202614379093,
+              "height": 8.667235009946005,
+              "rotation": 0,
+              "text": [
+                "88,00,000/-"
+              ]
+            },
+            "id": "ThHG6wWcP1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2025-10-13T11:32:31.456294Z",
+        "updated_at": "2025-10-13T11:32:31.456339Z",
+        "draft_created_at": "2025-10-13T11:29:04.229771Z",
+        "lead_time": 221.223,
+        "prediction": {},
+        "result_count": 4,
+        "unique_id": "dac01e09-2530-4525-b932-eddc0bb983dc",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 50,
+        "project": 8,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "file_upload": "5fc43a8f-Sfb0T.png",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "ocr": "/data/upload/8/5fc43a8f-Sfb0T.png"
+    },
+    "meta": {},
+    "created_at": "2025-10-13T11:28:43.603233Z",
+    "updated_at": "2025-10-13T11:32:31.546155Z",
+    "inner_id": 1,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 8,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 51,
+    "annotations": [
+      {
+        "id": 27,
+        "completed_by": 1,
+        "result": [
+          {
+            "original_width": 720,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 63.00457761131918,
+              "y": 14.981273408239701,
+              "width": 36.99542238868082,
+              "height": 11.73533083645443,
+              "rotation": 0
+            },
+            "id": "pZRq2s7ZO4",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectangle",
+            "origin": "manual"
+          },
+          {
+            "original_width": 720,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 63.00457761131918,
+              "y": 14.981273408239701,
+              "width": 36.99542238868082,
+              "height": 11.73533083645443,
+              "rotation": 0,
+              "labels": [
+                "date"
+              ]
+            },
+            "id": "pZRq2s7ZO4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "labels",
+            "origin": "manual"
+          },
+          {
+            "original_width": 720,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 63.00457761131918,
+              "y": 14.981273408239701,
+              "width": 36.99542238868082,
+              "height": 11.73533083645443,
+              "rotation": 0,
+              "text": [
+                "12042020"
+              ]
+            },
+            "id": "pZRq2s7ZO4",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          },
+          {
+            "original_width": 720,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 0.08322929671244278,
+              "y": 28.2147315855181,
+              "width": 99.70869746150643,
+              "height": 8.863920099875156,
+              "rotation": 0
+            },
+            "id": "fMNKmGsAef",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectangle",
+            "origin": "manual"
+          },
+          {
+            "original_width": 720,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 0.08322929671244278,
+              "y": 28.2147315855181,
+              "width": 99.70869746150643,
+              "height": 8.863920099875156,
+              "rotation": 0,
+              "labels": [
+                "name-field"
+              ]
+            },
+            "id": "fMNKmGsAef",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "labels",
+            "origin": "manual"
+          },
+          {
+            "original_width": 720,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 0.08322929671244278,
+              "y": 28.2147315855181,
+              "width": 99.70869746150643,
+              "height": 8.863920099875156,
+              "rotation": 0,
+              "text": [
+                "CORONA VIRUS CONTROL AND TREATMENT FUND"
+              ]
+            },
+            "id": "fMNKmGsAef",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          },
+          {
+            "original_width": 720,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 0,
+              "y": 37.70287141073659,
+              "width": 60.67415730337079,
+              "height": 9.862671660424475,
+              "rotation": 0
+            },
+            "id": "nneXRSCyTM",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectangle",
+            "origin": "manual"
+          },
+          {
+            "original_width": 720,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 0,
+              "y": 37.70287141073659,
+              "width": 60.67415730337079,
+              "height": 9.862671660424475,
+              "rotation": 0,
+              "labels": [
+                "amount-words"
+              ]
+            },
+            "id": "nneXRSCyTM",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "labels",
+            "origin": "manual"
+          },
+          {
+            "original_width": 720,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 0,
+              "y": 37.70287141073659,
+              "width": 60.67415730337079,
+              "height": 9.862671660424475,
+              "rotation": 0,
+              "text": [
+                "Fifty One Lacs only /-"
+              ]
+            },
+            "id": "nneXRSCyTM",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          },
+          {
+            "original_width": 720,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 67.83187682064087,
+              "y": 37.82771535580524,
+              "width": 32.043279234290466,
+              "height": 7.116104868913858,
+              "rotation": 0
+            },
+            "id": "6w7GwlUppb",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectangle",
+            "origin": "manual"
+          },
+          {
+            "original_width": 720,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 67.83187682064087,
+              "y": 37.82771535580524,
+              "width": 32.043279234290466,
+              "height": 7.116104868913858,
+              "rotation": 0,
+              "labels": [
+                "amount-number"
+              ]
+            },
+            "id": "6w7GwlUppb",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "labels",
+            "origin": "manual"
+          },
+          {
+            "original_width": 720,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 67.83187682064087,
+              "y": 37.82771535580524,
+              "width": 32.043279234290466,
+              "height": 7.116104868913858,
+              "rotation": 0,
+              "text": [
+                "51,00,000 /-"
+              ]
+            },
+            "id": "6w7GwlUppb",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2025-10-13T11:35:18.986460Z",
+        "updated_at": "2025-10-13T11:35:18.986513Z",
+        "draft_created_at": "2025-10-13T11:32:46.678875Z",
+        "lead_time": 166.318,
+        "prediction": {},
+        "result_count": 4,
+        "unique_id": "55425362-d8aa-44e4-9df2-3e22fd264082",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 51,
+        "project": 8,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "file_upload": "98961cdf-arghakhanchi-cement-to-construct-health-center-in-siyari.png",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "ocr": "/data/upload/8/98961cdf-arghakhanchi-cement-to-construct-health-center-in-siyari.png"
+    },
+    "meta": {},
+    "created_at": "2025-10-13T11:28:43.603445Z",
+    "updated_at": "2025-10-13T11:35:19.061300Z",
+    "inner_id": 2,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 8,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 52,
+    "annotations": [
+      {
+        "id": 28,
+        "completed_by": 1,
+        "result": [
+          {
+            "original_width": 275,
+            "original_height": 183,
+            "image_rotation": 0,
+            "value": {
+              "x": 66.21314266258086,
+              "y": 19.22596754057428,
+              "width": 28.828055839291792,
+              "height": 10.861423220973784,
+              "rotation": 0
+            },
+            "id": "qyEVSkWXMG",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectangle",
+            "origin": "manual"
+          },
+          {
+            "original_width": 275,
+            "original_height": 183,
+            "image_rotation": 0,
+            "value": {
+              "x": 66.21314266258086,
+              "y": 19.22596754057428,
+              "width": 28.828055839291792,
+              "height": 10.861423220973784,
+              "rotation": 0,
+              "labels": [
+                "date"
+              ]
+            },
+            "id": "qyEVSkWXMG",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "labels",
+            "origin": "manual"
+          },
+          {
+            "original_width": 275,
+            "original_height": 183,
+            "image_rotation": 0,
+            "value": {
+              "x": 66.21314266258086,
+              "y": 19.22596754057428,
+              "width": 28.828055839291792,
+              "height": 10.861423220973784,
+              "rotation": 0,
+              "text": [
+                "15092017"
+              ]
+            },
+            "id": "qyEVSkWXMG",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          },
+          {
+            "original_width": 275,
+            "original_height": 183,
+            "image_rotation": 0,
+            "value": {
+              "x": 5.31699012597889,
+              "y": 29.463171036204745,
+              "width": 82.24719101123596,
+              "height": 5.368289637952561,
+              "rotation": 0
+            },
+            "id": "91-GXutL7r",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectangle",
+            "origin": "manual"
+          },
+          {
+            "original_width": 275,
+            "original_height": 183,
+            "image_rotation": 0,
+            "value": {
+              "x": 5.31699012597889,
+              "y": 29.463171036204745,
+              "width": 82.24719101123596,
+              "height": 5.368289637952561,
+              "rotation": 0,
+              "labels": [
+                "name-field"
+              ]
+            },
+            "id": "91-GXutL7r",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "labels",
+            "origin": "manual"
+          },
+          {
+            "original_width": 275,
+            "original_height": 183,
+            "image_rotation": 0,
+            "value": {
+              "x": 5.31699012597889,
+              "y": 29.463171036204745,
+              "width": 82.24719101123596,
+              "height": 5.368289637952561,
+              "rotation": 0,
+              "text": [
+                "Anita Upadhaya -"
+              ]
+            },
+            "id": "91-GXutL7r",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          },
+          {
+            "original_width": 275,
+            "original_height": 183,
+            "image_rotation": 0,
+            "value": {
+              "x": 5.067756213823629,
+              "y": 34.08239700374532,
+              "width": 59.64998297582568,
+              "height": 9.113607990012483,
+              "rotation": 0
+            },
+            "id": "MoGMY7OEUM",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectangle",
+            "origin": "manual"
+          },
+          {
+            "original_width": 275,
+            "original_height": 183,
+            "image_rotation": 0,
+            "value": {
+              "x": 5.067756213823629,
+              "y": 34.08239700374532,
+              "width": 59.64998297582568,
+              "height": 9.113607990012483,
+              "rotation": 0,
+              "labels": [
+                "amount-words"
+              ]
+            },
+            "id": "MoGMY7OEUM",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "labels",
+            "origin": "manual"
+          },
+          {
+            "original_width": 275,
+            "original_height": 183,
+            "image_rotation": 0,
+            "value": {
+              "x": 5.067756213823629,
+              "y": 34.08239700374532,
+              "width": 59.64998297582568,
+              "height": 9.113607990012483,
+              "rotation": 0,
+              "text": [
+                "Rupees Ten Thousand only -"
+              ]
+            },
+            "id": "MoGMY7OEUM",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          },
+          {
+            "original_width": 275,
+            "original_height": 183,
+            "image_rotation": 0,
+            "value": {
+              "x": 69.7024174327545,
+              "y": 36.20474406991261,
+              "width": 24.59107933265237,
+              "height": 8.364544319600498,
+              "rotation": 0
+            },
+            "id": "m6_kS025Dj",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectangle",
+            "origin": "manual"
+          },
+          {
+            "original_width": 275,
+            "original_height": 183,
+            "image_rotation": 0,
+            "value": {
+              "x": 69.7024174327545,
+              "y": 36.20474406991261,
+              "width": 24.59107933265237,
+              "height": 8.364544319600498,
+              "rotation": 0,
+              "labels": [
+                "amount-number"
+              ]
+            },
+            "id": "m6_kS025Dj",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "labels",
+            "origin": "manual"
+          },
+          {
+            "original_width": 275,
+            "original_height": 183,
+            "image_rotation": 0,
+            "value": {
+              "x": 69.7024174327545,
+              "y": 36.20474406991261,
+              "width": 24.59107933265237,
+              "height": 8.364544319600498,
+              "rotation": 0,
+              "text": [
+                "NPR - 10,000 /-"
+              ]
+            },
+            "id": "m6_kS025Dj",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2025-10-13T11:40:55.170396Z",
+        "updated_at": "2025-10-13T11:40:55.170444Z",
+        "draft_created_at": "2025-10-13T11:35:34.382333Z",
+        "lead_time": 335.099,
+        "prediction": {},
+        "result_count": 4,
+        "unique_id": "66cad429-c169-4cbb-b722-48d18a6ae9d9",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 52,
+        "project": 8,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "file_upload": "c8685282-4.jpg",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "ocr": "/data/upload/8/c8685282-4.jpg"
+    },
+    "meta": {},
+    "created_at": "2025-10-13T11:28:43.603547Z",
+    "updated_at": "2025-10-13T11:40:55.265935Z",
+    "inner_id": 3,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 8,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 53,
+    "annotations": [
+      {
+        "id": 29,
+        "completed_by": 1,
+        "result": [
+          {
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 60.79900124843945,
+              "y": 24.344569288389515,
+              "width": 21.47315855181023,
+              "height": 7.740324594257174,
+              "rotation": 0
+            },
+            "id": "jJIAytewmy",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectangle",
+            "origin": "manual"
+          },
+          {
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 60.79900124843945,
+              "y": 24.344569288389515,
+              "width": 21.47315855181023,
+              "height": 7.740324594257174,
+              "rotation": 0,
+              "labels": [
+                "date"
+              ]
+            },
+            "id": "jJIAytewmy",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "labels",
+            "origin": "manual"
+          },
+          {
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 60.79900124843945,
+              "y": 24.344569288389515,
+              "width": 21.47315855181023,
+              "height": 7.740324594257174,
+              "rotation": 0,
+              "text": [
+                "20022082"
+              ]
+            },
+            "id": "jJIAytewmy",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          },
+          {
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 14.606741573033707,
+              "y": 31.335830212234704,
+              "width": 44.694132334581774,
+              "height": 4.868913857677903,
+              "rotation": 0
+            },
+            "id": "2zGuubVYsN",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectangle",
+            "origin": "manual"
+          },
+          {
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 14.606741573033707,
+              "y": 31.335830212234704,
+              "width": 44.694132334581774,
+              "height": 4.868913857677903,
+              "rotation": 0,
+              "labels": [
+                "name-field"
+              ]
+            },
+            "id": "2zGuubVYsN",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "labels",
+            "origin": "manual"
+          },
+          {
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 14.606741573033707,
+              "y": 31.335830212234704,
+              "width": 44.694132334581774,
+              "height": 4.868913857677903,
+              "rotation": 0,
+              "text": [
+                "Dishan Shakya"
+              ]
+            },
+            "id": "2zGuubVYsN",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          },
+          {
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 13.48314606741573,
+              "y": 35.45568039950062,
+              "width": 46.81647940074907,
+              "height": 8.739076154806497,
+              "rotation": 0
+            },
+            "id": "5YXxlPtsk9",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectangle",
+            "origin": "manual"
+          },
+          {
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 13.48314606741573,
+              "y": 35.45568039950062,
+              "width": 46.81647940074907,
+              "height": 8.739076154806497,
+              "rotation": 0,
+              "labels": [
+                "amount-words"
+              ]
+            },
+            "id": "5YXxlPtsk9",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "labels",
+            "origin": "manual"
+          },
+          {
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 13.48314606741573,
+              "y": 35.45568039950062,
+              "width": 46.81647940074907,
+              "height": 8.739076154806497,
+              "rotation": 0,
+              "text": [
+                "Five lakhs only"
+              ]
+            },
+            "id": "5YXxlPtsk9",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          },
+          {
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 63.04619225967541,
+              "y": 37.453183520599254,
+              "width": 19.35081148564295,
+              "height": 7.116104868913851,
+              "rotation": 0
+            },
+            "id": "ADF0NX78Km",
+            "from_name": "bbox",
+            "to_name": "image",
+            "type": "rectangle",
+            "origin": "manual"
+          },
+          {
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 63.04619225967541,
+              "y": 37.453183520599254,
+              "width": 19.35081148564295,
+              "height": 7.116104868913851,
+              "rotation": 0,
+              "labels": [
+                "amount-number"
+              ]
+            },
+            "id": "ADF0NX78Km",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "labels",
+            "origin": "manual"
+          },
+          {
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 63.04619225967541,
+              "y": 37.453183520599254,
+              "width": 19.35081148564295,
+              "height": 7.116104868913851,
+              "rotation": 0,
+              "text": [
+                "500000 /-"
+              ]
+            },
+            "id": "ADF0NX78Km",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2025-10-13T11:42:28.967844Z",
+        "updated_at": "2025-10-13T11:42:28.967901Z",
+        "draft_created_at": "2025-10-13T11:41:09.008535Z",
+        "lead_time": 92.709,
+        "prediction": {},
+        "result_count": 4,
+        "unique_id": "1f12fd7b-23f4-4ed8-b824-06697861b9c4",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 53,
+        "project": 8,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "file_upload": "8853902e-IMG_20250625_080927_jpg.rf.2dc6cb2d82fb01508413fa97293d0b2c.jpg",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "ocr": "/data/upload/8/8853902e-IMG_20250625_080927_jpg.rf.2dc6cb2d82fb01508413fa97293d0b2c.jpg"
+    },
+    "meta": {},
+    "created_at": "2025-10-13T11:28:43.603697Z",
+    "updated_at": "2025-10-13T11:42:29.046127Z",
+    "inner_id": 4,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 8,
+    "updated_by": 1,
+    "comment_authors": []
+  }
+]

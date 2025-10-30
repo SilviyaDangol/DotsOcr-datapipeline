@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15/pagecontent.xsd">
+  <Metadata>
+    <Creator>Label Studio</Creator>
+    <Created>2025-10-13T07:01:08.838757Z</Created>
+    <LastChange>2025-10-13T07:01:08.838796Z</LastChange>
+  </Metadata>
+  <Page imageFilename="316_JPG.jpg" imageWidth="1608" imageHeight="763">
+    <TextRegion id="r1" type="name-field">
+      <Coords points="168,227 909,227 909,286 168,286"/>
+      <TextEquiv>
+        <Unicode>SANTOSH GHIMIRE</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="amount-words">
+      <Coords points="163,288 1069,288 1069,381 163,381"/>
+      <TextEquiv>
+        <Unicode>Sixty thousand rupees only</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="amount-number">
+      <Coords points="1131,306 1524,306 1524,378 1131,378"/>
+      <TextEquiv>
+        <Unicode>60,000</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="date">
+      <Coords points="1083,131 1524,131 1524,234 1083,234"/>
+      <TextEquiv>
+        <Unicode>05022080</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

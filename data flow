@@ -1,0 +1,19 @@
+# Requires Python >=3.8
+pip install label-studio
+# Start the server at http://localhost:8080
+label-studio
+
+
+
+
+#This has been automated with pipeline.py
+
+image folder
+image folder -> labelstudio -> json with labels
+json -> pagexml :"jsontopagexml3.py"
+json + image folder -> "jsontopagexml.py" -> xml-img-pairs
+xml-img-pairs -> create_training_data.py-> training_data.py
+
+
+
+

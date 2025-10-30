@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15/pagecontent.xsd">
+  <Metadata>
+    <Creator>Label Studio</Creator>
+    <Created>2025-10-13T07:16:56.939443Z</Created>
+    <LastChange>2025-10-13T07:16:56.939497Z</LastChange>
+  </Metadata>
+  <Page imageFilename="75_JPG.jpg" imageWidth="1812" imageHeight="803">
+    <TextRegion id="r1" type="date">
+      <Coords points="1185,100 1699,100 1699,209 1185,209"/>
+      <TextEquiv>
+        <Unicode>23032023</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="name-field">
+      <Coords points="152,230 965,230 965,281 152,281"/>
+      <TextEquiv>
+        <Unicode>Bishal Thakali</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="amount-words">
+      <Coords points="152,286 1145,286 1145,370 152,370"/>
+      <TextEquiv>
+        <Unicode>Eighteen Thousand Rupees only /-</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="date">
+      <Coords points="1232,294 1683,294 1683,375 1232,375"/>
+      <TextEquiv>
+        <Unicode>18,000 /-</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

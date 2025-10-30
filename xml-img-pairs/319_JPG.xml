@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15/pagecontent.xsd">
+  <Metadata>
+    <Creator>Label Studio</Creator>
+    <Created>2025-10-13T06:59:09.604952Z</Created>
+    <LastChange>2025-10-13T06:59:09.604998Z</LastChange>
+  </Metadata>
+  <Page imageFilename="319_JPG.jpg" imageWidth="1640" imageHeight="763">
+    <TextRegion id="r1" type="date">
+      <Coords points="1110,142 1566,142 1566,243 1110,243"/>
+      <TextEquiv>
+        <Unicode>31022022</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="name-field">
+      <Coords points="162,244 960,244 960,302 162,302"/>
+      <TextEquiv>
+        <Unicode>Garima Acharya</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="amount-words">
+      <Coords points="158,302 1081,302 1081,395 158,395"/>
+      <TextEquiv>
+        <Unicode>Two lakhs Seventry four Thousand only</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="amount-number">
+      <Coords points="1143,321 1568,321 1568,394 1143,394"/>
+      <TextEquiv>
+        <Unicode>2,74,000 /-</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

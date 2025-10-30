@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15/pagecontent.xsd">
+  <Metadata>
+    <Creator>Label Studio</Creator>
+    <Created>2025-10-13T07:41:40.054447Z</Created>
+    <LastChange>2025-10-13T07:41:40.054490Z</LastChange>
+  </Metadata>
+  <Page imageFilename="16_JPG.jpg" imageWidth="1748" imageHeight="739">
+    <TextRegion id="r1" type="date">
+      <Coords points="1172,145 1680,145 1680,239 1172,239"/>
+      <TextEquiv>
+        <Unicode>18032026</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="amount-number">
+      <Coords points="1222,301 1662,301 1662,368 1222,368"/>
+      <TextEquiv>
+        <Unicode>4,000/-</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="name-field">
+      <Coords points="138,222 927,222 927,278 138,278"/>
+      <TextEquiv>
+        <Unicode>Abhinav Napit</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="amount-words">
+      <Coords points="124,268 1136,268 1136,367 124,367"/>
+      <TextEquiv>
+        <Unicode>Four Thousand Rupees Only</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="name-field">
+      <Coords points="531,351 540,351 540,374 531,374"/>
+      <TextEquiv>
+        <Unicode>Abhinav Napit</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15/pagecontent.xsd">
+  <Metadata>
+    <Creator>Label Studio</Creator>
+    <Created>2025-10-13T11:42:28.967844Z</Created>
+    <LastChange>2025-10-13T11:42:28.967901Z</LastChange>
+  </Metadata>
+  <Page imageFilename="IMG_20250625_080927_jpg.rf.2dc6cb2d82fb01508413fa97293d0b2c.jpg" imageWidth="640" imageHeight="640">
+    <TextRegion id="r1" type="date">
+      <Coords points="389,155 526,155 526,205 389,205"/>
+      <TextEquiv>
+        <Unicode>20022082</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="name-field">
+      <Coords points="93,200 379,200 379,231 93,231"/>
+      <TextEquiv>
+        <Unicode>Dishan Shakya</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="amount-words">
+      <Coords points="86,226 385,226 385,282 86,282"/>
+      <TextEquiv>
+        <Unicode>Five lakhs only</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="amount-number">
+      <Coords points="403,239 527,239 527,285 403,285"/>
+      <TextEquiv>
+        <Unicode>500000 /-</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

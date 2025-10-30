@@ -1,0 +1,32 @@
+# Configuration for DoTOCR Data Pipeline
+# Edit these paths to match your project structure
+
+paths:
+  # Directory containing Label Studio JSON exports
+  json_input_dir: 'json from labelstudio'
+  
+  # Directory containing original images
+  images_dir: 'collected_check_images'
+  
+  # Output directory for PageXML and paired images
+  pagexml_output_dir: 'xml-img-pairs'
+  
+  # Output directory for training JSONL files
+  training_data_dir: 'training_data'
+
+training:
+  # Create both layout+text and layout-only versions
+  create_both_versions: false
+  
+  # Base name for output files (timestamp will be appended)
+  output_basename: 'training'
+
+# Optional: Advanced settings
+validation:
+  # Validate PageXML structure after generation
+  validate_xml: true
+  
+# Optional: Logging
+logging:
+  # Log level: DEBUG, INFO, WARNING, ERROR
+  level: 'INFO'

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15/pagecontent.xsd">
+  <Metadata>
+    <Creator>Label Studio</Creator>
+    <Created>2025-10-13T07:03:28.230394Z</Created>
+    <LastChange>2025-10-13T07:03:28.230445Z</LastChange>
+  </Metadata>
+  <Page imageFilename="229_JPG.jpg" imageWidth="1632" imageHeight="724">
+    <TextRegion id="r1" type="name-field">
+      <Coords points="150,131 1045,131 1045,216 150,216"/>
+      <TextEquiv>
+        <Unicode>Sushil Bhasima</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="amount-words">
+      <Coords points="153,217 1055,217 1055,313 153,313"/>
+      <TextEquiv>
+        <Unicode>One lakh only</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="amount-number">
+      <Coords points="1134,239 1542,239 1542,308 1134,308"/>
+      <TextEquiv>
+        <Unicode>1,00,000 /-</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="date">
+      <Coords points="1076,58 1541,58 1541,159 1076,159"/>
+      <TextEquiv>
+        <Unicode>01042080</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

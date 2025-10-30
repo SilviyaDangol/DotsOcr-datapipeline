@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15/pagecontent.xsd">
+  <Metadata>
+    <Creator>Label Studio</Creator>
+    <Created>2025-10-13T06:52:45.722593Z</Created>
+    <LastChange>2025-10-13T06:52:45.722648Z</LastChange>
+  </Metadata>
+  <Page imageFilename="324_JPG.jpg" imageWidth="1456" imageHeight="644">
+    <TextRegion id="r1" type="date">
+      <Coords points="976,131 1397,131 1397,189 976,189"/>
+      <TextEquiv>
+        <Unicode>24102023</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="name-field">
+      <Coords points="115,187 819,187 819,236 115,236"/>
+      <TextEquiv>
+        <Unicode>Niraj Shah</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="amount-words">
+      <Coords points="107,236 869,236 869,322 107,322"/>
+      <TextEquiv>
+        <Unicode>One lakh and fifty thousand only</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="amount-number">
+      <Coords points="1025,249 1390,249 1390,327 1025,327"/>
+      <TextEquiv>
+        <Unicode>1,50,000 /-</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15/pagecontent.xsd">
+  <Metadata>
+    <Creator>Label Studio</Creator>
+    <Created>2025-10-13T06:49:50.163344Z</Created>
+    <LastChange>2025-10-13T06:49:50.163396Z</LastChange>
+  </Metadata>
+  <Page imageFilename="335_JPG.jpg" imageWidth="1684" imageHeight="742">
+    <TextRegion id="r1" type="name-field">
+      <Coords points="159,201 1017,201 1017,257 159,257"/>
+      <TextEquiv>
+        <Unicode>Harry Sharma</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="amount-words">
+      <Coords points="152,258 1094,258 1094,343 152,343"/>
+      <TextEquiv>
+        <Unicode>Fifteen Thousand Rupees Only /-</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="date">
+      <Coords points="1105,87 1573,87 1573,196 1105,196"/>
+      <TextEquiv>
+        <Unicode>17042921</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="amount-number">
+      <Coords points="1153,257 1568,257 1568,348 1153,348"/>
+      <TextEquiv>
+        <Unicode>15,000 /-</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

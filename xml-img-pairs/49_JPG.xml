@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15/pagecontent.xsd">
+  <Metadata>
+    <Creator>Label Studio</Creator>
+    <Created>2025-10-13T07:24:21.978071Z</Created>
+    <LastChange>2025-10-13T07:24:21.978141Z</LastChange>
+  </Metadata>
+  <Page imageFilename="49_JPG.jpg" imageWidth="1412" imageHeight="605">
+    <TextRegion id="r1" type="date">
+      <Coords points="945,116 1361,116 1361,195 945,195"/>
+      <TextEquiv>
+        <Unicode>01052021</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="name-field">
+      <Coords points="112,177 838,177 838,225 112,225"/>
+      <TextEquiv>
+        <Unicode>Chhiringma Sherpa</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="amount-number">
+      <Coords points="995,242 1345,242 1345,303 995,303"/>
+      <TextEquiv>
+        <Unicode>3000 /-</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="amount-words">
+      <Coords points="104,219 918,219 918,303 104,303"/>
+      <TextEquiv>
+        <Unicode>Three Thousand Rupees Only</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

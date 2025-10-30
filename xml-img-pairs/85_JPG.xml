@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15/pagecontent.xsd">
+  <Metadata>
+    <Creator>Label Studio</Creator>
+    <Created>2025-10-13T07:17:02.942453Z</Created>
+    <LastChange>2025-10-13T07:17:02.942506Z</LastChange>
+  </Metadata>
+  <Page imageFilename="85_JPG.jpg" imageWidth="1724" imageHeight="820">
+    <TextRegion id="r1" type="name-field">
+      <Coords points="139,189 802,189 802,264 139,264"/>
+      <TextEquiv>
+        <Unicode>Maya Karki</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="date">
+      <Coords points="1109,86 1587,86 1587,196 1109,196"/>
+      <TextEquiv>
+        <Unicode>11012022</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="amount-number">
+      <Coords points="1170,276 1577,276 1577,351 1170,351"/>
+      <TextEquiv>
+        <Unicode>5,000/-</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="amount-words">
+      <Coords points="139,254 1121,254 1121,360 139,360"/>
+      <TextEquiv>
+        <Unicode>Five Thousand Rupees only</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

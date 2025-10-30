@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15/pagecontent.xsd">
+  <Metadata>
+    <Creator>Label Studio</Creator>
+    <Created>2025-10-13T07:22:19.708162Z</Created>
+    <LastChange>2025-10-13T07:22:19.708222Z</LastChange>
+  </Metadata>
+  <Page imageFilename="58_JPG.jpg" imageWidth="1588" imageHeight="723">
+    <TextRegion id="r1" type="date">
+      <Coords points="1070,149 1526,149 1526,234 1070,234"/>
+      <TextEquiv>
+        <Unicode>06032019</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="name-field">
+      <Coords points="127,220 1018,220 1018,274 127,274"/>
+      <TextEquiv>
+        <Unicode>Laxmi Bhandari</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="amount-words">
+      <Coords points="117,272 1014,272 1014,358 117,358"/>
+      <TextEquiv>
+        <Unicode>Six Thousand Rupees Only</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="amount-number">
+      <Coords points="1129,298 1515,298 1515,371 1129,371"/>
+      <TextEquiv>
+        <Unicode>6000 /-</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

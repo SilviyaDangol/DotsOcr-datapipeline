@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15/pagecontent.xsd">
+  <Metadata>
+    <Creator>Label Studio</Creator>
+    <Created>2025-10-13T07:38:57.649144Z</Created>
+    <LastChange>2025-10-13T07:38:57.649201Z</LastChange>
+  </Metadata>
+  <Page imageFilename="21_JPG.jpg" imageWidth="1748" imageHeight="762">
+    <TextRegion id="r1" type="date">
+      <Coords points="1119,95 1608,95 1608,198 1119,198"/>
+      <TextEquiv>
+        <Unicode>29042021</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="name-field">
+      <Coords points="141,192 881,192 881,256 141,256"/>
+      <TextEquiv>
+        <Unicode>Shristee Rana</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="amount-number">
+      <Coords points="1190,278 1594,278 1594,341 1190,341"/>
+      <TextEquiv>
+        <Unicode>9,000 /-</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="amount-words">
+      <Coords points="132,258 1101,258 1101,354 132,354"/>
+      <TextEquiv>
+        <Unicode>Nine Thousand Rupees Only /-</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

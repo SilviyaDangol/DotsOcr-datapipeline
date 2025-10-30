@@ -1,0 +1,12 @@
+.venv/
+_pycache_/
+collected_check_images/
+"json from labelstudio"/initial.json
+pagexml_output-2/
+collab_package.zip
+helper/jsontopagexml2.py
+helper/keep_singe_image.py
+training_data/training3.jsonl
+train.jsonl
+val.jsonl
+

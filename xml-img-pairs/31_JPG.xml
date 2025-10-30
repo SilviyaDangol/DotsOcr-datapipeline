@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15/pagecontent.xsd">
+  <Metadata>
+    <Creator>Label Studio</Creator>
+    <Created>2025-10-13T07:33:55.049487Z</Created>
+    <LastChange>2025-10-13T07:33:55.049527Z</LastChange>
+  </Metadata>
+  <Page imageFilename="31_JPG.jpg" imageWidth="1804" imageHeight="777">
+    <TextRegion id="r1" type="date">
+      <Coords points="1175,110 1683,110 1683,232 1175,232"/>
+      <TextEquiv>
+        <Unicode>03062018</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="name-field">
+      <Coords points="158,242 959,242 959,302 158,302"/>
+      <TextEquiv>
+        <Unicode>Kush Tajpuriya</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="amount-words">
+      <Coords points="148,294 1151,294 1151,384 148,384"/>
+      <TextEquiv>
+        <Unicode>Eight Thousand Rupees Only /-</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="amount-number">
+      <Coords points="1240,302 1675,302 1675,383 1240,383"/>
+      <TextEquiv>
+        <Unicode>8,000 /-</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>
